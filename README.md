@@ -1,8 +1,8 @@
-# WC2026 Fantasy Draft Challenge
+# WC 2026 Fantasy Draft Challenge
 
 A full-stack fantasy football game built for the FIFA World Cup 2026. Draft players, manage your squad across 8 rounds, and compete with friends in private mini-leagues.
 
-Developed by Thakur Garg — github.com/JUNU-PANDA
+Developed by Thakur Garg — github.com/junupanda
 
 ## Overview
 
